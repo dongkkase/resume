@@ -192,7 +192,7 @@ async function downloadNovel(title, episodeLinks, startEpisode) {
         }
         else
         {
-            duration_time = 3500;
+            duration_time = 7500;
         }
 
         await new Promise(r => setTimeout(r, duration_time + Math.random() * duration_time));
